@@ -69,7 +69,7 @@ CREATE TABLE faturas_matriculas(
     data_pagamento TIMESTAMP,
     data_cancelamento DATE,
     status VARCHAR(20) NOT NULL DEFAULT 'PENDENTE'
-        CHECK (status IN ('PENDENTE', 'PAGA', 'ATRASADA', 'VENCIDA')),
+        CHECK (status IN ('PENDENTE', 'PAGA', 'CANCELADA', 'VENCIDA')),
     UNIQUE (matricula_id, data_vencimento)
 );
 
